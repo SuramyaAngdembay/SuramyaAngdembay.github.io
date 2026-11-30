@@ -1,7 +1,7 @@
 # Suramya Angdembay — personal site
 
-Static GitHub Pages site, one page in the usual CS-academic layout: bio and links, News, Papers, Research.
-`index.html` + `styles.css`, no JavaScript and no external libraries. `research.html` redirects to
+Static GitHub Pages site, one page: intro card (bio, links, photo), News, Papers, Research, Contact. Visual style
+from the October 2026 design (Lato + serif headings, `styles.css`); no JavaScript. `research.html` redirects to
 `index.html#research` so old links keep working.
 
 ## Local preview
