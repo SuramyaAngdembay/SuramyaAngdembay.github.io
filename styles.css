@@ -6,15 +6,6 @@
   --bg: #ffffff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #e6e6e6;
-    --muted: #a3a3a3;
-    --link: #8ab4f8;
-    --rule: #333333;
-    --bg: #121212;
-  }
-}
 
 * {
   box-sizing: border-box;
